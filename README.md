@@ -62,3 +62,4 @@ Adopt one habit from day one: save your own kick starting point as a preset befo
 Softube and Sds Drum Suite are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior may differ between versions.
 
 <!-- m:c6febbe169 -->
+
